@@ -11,3 +11,5 @@ pub mod block_entropy;
 pub use block_entropy::compute_block_entropy;
 pub mod section_protection;
 pub use section_protection::SectionProtection;
+pub mod binary_crc;
+pub use binary_crc::compute_binary_crc32;
