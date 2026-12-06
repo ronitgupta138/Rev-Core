@@ -13,3 +13,5 @@ pub mod section_protection;
 pub use section_protection::SectionProtection;
 pub mod binary_crc;
 pub use binary_crc::compute_binary_crc32;
+pub mod strings;
+pub use strings::{extract_ascii_strings, ExtractedString};
